@@ -12,7 +12,6 @@ const Part = (props) => {
   return(
     <>
     <p> Part Name is: {props.part} and Number of Exercises =  {props.exercises}</p>
-   
     </>
   )
 }
